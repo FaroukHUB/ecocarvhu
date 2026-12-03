@@ -89,10 +89,16 @@ export const pages: Record<PageKey, PageEntry> = {
     title: "Rachat voiture en panne et non roulante",
     description:
       "Faites étudier le rachat de votre voiture en panne ou non roulante en PACA. Décrivez son état et joignez des photos : offre après examen.",
-    h1: "Faire étudier le rachat de votre véhicule",
+    h1: "Rachat de voiture en panne ou non roulante",
     intent: "Transactionnelle : obtenir une étude de rachat",
     primaryQuery: "rachat voiture en panne",
-    secondaryQueries: ["rachat voiture accidentée", "vendre voiture pour pièces"],
+    secondaryQueries: [
+      "rachat véhicule non roulant",
+      "reprise voiture non roulante",
+      "vendre voiture non roulante",
+      "rachat voiture moteur HS",
+      "rachat voiture accidentée",
+    ],
     sitemap: true,
   },
   rachatTaxi: {

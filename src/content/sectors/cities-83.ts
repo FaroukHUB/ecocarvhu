@@ -324,7 +324,7 @@ export const cities83: Sector[] = [
       "Draguignan",
       "83300",
       "Maison avec terrain, cour ou rue du centre : précisez l'emplacement, les conditions sont confirmées avant le rendez-vous.",
-      ["épaviste Draguignan", "enlèvement voiture Draguignan", "épaviste Var arrière-pays"],
+      ["épaviste Draguignan", "enlèvement voiture Draguignan", "épaviste 83300", "épaviste Var"],
     ),
     lead:
       "Sous-préfecture du Var, Draguignan se trouve dans l'arrière-pays, loin du littoral. On y trouve beaucoup de maisons avec terrain, où une vieille voiture peut rester stationnée longtemps : indiquez où elle se trouve sur la parcelle et comment on y accède.",
@@ -385,6 +385,110 @@ export const cities83: Sector[] = [
         ],
       },
       nearby: ["Trans-en-Provence", "Flayosc"],
+      // Audit Search Console du 03/12/2026 : « épaviste Draguignan » proche de la
+      // 1re page. Formulaire en 2e position, aucune condition commerciale non validée.
+      order: [
+        "extra:drag-gratuite",
+        "form",
+        "extra:drag-terrain",
+        "access",
+        "guide",
+        "situations",
+        "extra:drag-documents",
+        "faq",
+      ],
+      hideFormAside: true,
+      extraSections: [
+        {
+          id: "drag-gratuite",
+          eyebrow: "Épaviste à Draguignan",
+          title: "Épave à Draguignan : quand l'enlèvement est gratuit",
+          paragraphs: [
+            "**Pour un véhicule complet et accessible**, l'enlèvement est gratuit : moteur, pot catalytique et batterie en place, et un camion qui peut s'en approcher normalement.",
+            "**Pour un véhicule incomplet ou difficile à atteindre**, les conditions sont étudiées et vous sont confirmées avant le rendez-vous, jamais après. Dans tous les cas, la remise d'un véhicule hors d'usage complet à un centre VHU agréé ne coûte rien à son détenteur.",
+          ],
+          links: [
+            {
+              label: "Pourquoi « enlèvement gratuit » mérite une explication",
+              guide: "enlevement-epave-gratuit-paca",
+              anchor: "pourquoi-enlevement-gratuit-merite-une-explication",
+            },
+          ],
+          formCta: "Demander l'enlèvement",
+        },
+        {
+          id: "drag-terrain",
+          eyebrow: "Sur place",
+          title: "Voiture sur un terrain, en panne ou accidentée : quoi signaler",
+          blocks: [
+            {
+              title: "Au fond d'un terrain ou d'une cour",
+              paragraphs: [
+                "Indiquez la distance jusqu'au portail, sa largeur et la nature du sol (herbe, gravier, terre). Une photo du chemin d'accès vaut mieux qu'une longue description.",
+              ],
+            },
+            {
+              title: "Elle ne démarre plus",
+              paragraphs: [
+                "Une panne ne rend pas le véhicule incomplet. Dites si les roues tournent, si les pneus sont à plat et si le frein à main est bloqué.",
+              ],
+            },
+            {
+              title: "Elle a été accidentée",
+              paragraphs: [
+                "Joignez des photos des dommages. En cas de gage ou d'opposition, voyez les [démarches officielles sur Service-Public](https://www.service-public.fr/particuliers/vosdroits/F34107).",
+              ],
+            },
+          ],
+          links: [
+            {
+              label: "Véhicule complet : une panne n'est pas une pièce manquante",
+              guide: "enlevement-epave-gratuit-paca",
+              anchor: "vehicule-complet-une-panne-n-est-pas-une-piece-manquante",
+            },
+          ],
+        },
+        {
+          id: "drag-documents",
+          eyebrow: "Documents",
+          title: "Papiers, procuration et certificat de destruction",
+          blocks: [
+            {
+              title: "À préparer",
+              list: [
+                "La **carte grise** barrée (« Vendu le … pour destruction »), datée et signée par chaque titulaire.",
+                "La **déclaration de cession (cerfa 15776)**.",
+                "Un **certificat de situation administrative** de moins de 15 jours, gratuit en ligne.",
+              ],
+            },
+            {
+              title: "Si vous ne serez pas là",
+              paragraphs: [
+                "Départ de la commune, mutation : la personne présente au rendez-vous doit avoir les clés, les documents et une procuration signée par le titulaire de la carte grise.",
+              ],
+            },
+            {
+              title: "Après l'enlèvement",
+              paragraphs: [
+                "Le véhicule est remis à un centre VHU agréé, qui délivre le **certificat de destruction**. Conservez-le avec la déclaration de cession.",
+              ],
+            },
+          ],
+          links: [
+            {
+              label: "Les trois documents à préparer",
+              guide: "documents-enlevement-epave-paca",
+              anchor: "les-trois-documents-a-preparer-pour-la-remise",
+            },
+            {
+              label: "Mandat, succession, leasing",
+              guide: "documents-enlevement-epave-paca",
+              anchor: "succession-mandat-leasing-les-cas-a-signaler",
+            },
+          ],
+          sources: "Source officielle : [Service-Public, véhicule à détruire (F1468)](https://www.service-public.fr/particuliers/vosdroits/F1468).",
+        },
+      ],
     },
   },
 ];

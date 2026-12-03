@@ -296,14 +296,21 @@ const baseSectors: Sector[] = [
     seo: {
       title: "Épaviste Nice (06) : enlèvement d'épave",
       description:
-        "Enlèvement d'épave gratuit à Nice et dans les Alpes-Maritimes pour un véhicule complet : voiture en panne, accidentée ou hors d'usage. Conditions avant passage.",
+        "Épaviste à Nice et dans le 06 : enlèvement gratuit d'un véhicule complet, accidenté ou en panne, remis à un centre VHU agréé pour destruction.",
       h1: "Enlèvement d'épave gratuit à Nice",
       intent: "Locale transactionnelle : faire enlever un véhicule à Nice",
       primaryQuery: "enlèvement épave Nice",
-      secondaryQueries: ["épaviste Nice", "enlèvement voiture Nice", "épaviste Alpes-Maritimes"],
+      secondaryQueries: [
+        "épaviste Nice",
+        "épaviste 06",
+        "enlèvement épave 06",
+        "enlèvement VHU Nice",
+        "enlèvement véhicule accidenté Nice",
+        "destruction voiture Nice",
+      ],
     },
     lead:
-      "Nice se trouve dans les Alpes-Maritimes, à bonne distance des autres villes visées dans les Bouches-du-Rhône. L'organisation d'un enlèvement y est donc confirmée séparément : votre demande précise le quartier ou le code postal et l'accès, pour une réponse fiable.",
+      "Voiture en panne, accidentée ou hors d'usage à Nice ou dans les Alpes-Maritimes (06) : décrivez-la avec son code postal et son accès. L'enlèvement est organisé pour votre dossier, et le véhicule est remis à un centre VHU agréé pour sa destruction.",
     accessTips: [
       "Indiquez le code postal (06000, 06100, 06200 ou 06300) ou la commune voisine si le véhicule est hors de Nice.",
       "Parking en sous-sol : précisez le niveau, la hauteur et la présence d'une rampe en courbe.",
@@ -323,6 +330,10 @@ const baseSectors: Sector[] = [
       {
         q: "Le véhicule est immatriculé à l'étranger : est-ce possible ?",
         a: "Les démarches ne sont pas les mêmes qu'avec une carte grise française. Indiquez le pays d'immatriculation dans la demande : la procédure applicable est vérifiée avant toute intervention.",
+      },
+      {
+        q: "Qui s'occupe de la destruction du véhicule ?",
+        a: "Un centre VHU agréé : c'est lui qui dépollue et démonte le véhicule, et qui délivre le certificat de destruction. EcocarVHU organise l'enlèvement et la remise du véhicule à ce centre.",
       },
       {
         q: "Combien de temps faut-il pour obtenir une réponse ?",

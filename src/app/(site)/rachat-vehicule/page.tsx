@@ -28,8 +28,21 @@ const faq = [
     link: { href: "/rachat-taxi", label: "Rachat de taxi" },
   },
   {
-    q: "Quels documents faudra-t-il ?",
-    a: "Pour toute cession : la carte grise au nom du vendeur, un certificat de situation administrative récent et la déclaration de cession. Ils ne sont pas demandés dans le formulaire.",
+    q: "Peut-on revendre une voiture en panne ?",
+    a: "Oui, mais pas à n'importe qui. Si elle n'est plus en état de rouler, la vente à un particulier est interdite, même « pour pièces » : elle doit être vendue à un professionnel de l'automobile. Une voiture en panne qui roule encore suit les règles d'une vente ordinaire, contrôle technique compris.",
+    link: { href: "/blog/vendre-voiture-en-panne", label: "Vendre une voiture en panne : à qui ?" },
+  },
+  {
+    q: "Vaut-il mieux vendre une voiture non roulante à un professionnel ou à la casse ?",
+    a: "Cela dépend de son état. Si elle garde une valeur (réparation possible, pièces), une étude de rachat par un professionnel peut aboutir à une offre. Si elle est hors d'usage, elle doit être remise à un centre VHU agréé pour destruction, qui délivre le certificat de destruction. Dans les deux cas, comparez le montant réellement versé, les frais éventuels et les justificatifs remis.",
+  },
+  {
+    q: "Faut-il déplacer la voiture pour la faire racheter ?",
+    a: "Non, et n'essayez pas de faire rouler un véhicule dangereux. Indiquez où il est stationné et comment y accéder (rue, cour, parking, sous-sol) : la reprise sur place est étudiée avec votre dossier, et ses conditions sont confirmées après étude.",
+  },
+  {
+    q: "Quels documents faut-il pour vendre une voiture en panne à un professionnel ?",
+    a: "La carte grise au nom du vendeur (signée par tous les titulaires), un certificat de situation administrative de moins de 15 jours et la déclaration de cession. La vente doit être faite par le propriétaire. Ces documents ne sont pas demandés dans le formulaire.",
   },
 ];
 
@@ -43,9 +56,9 @@ export default function RachatPage() {
         title={page.h1}
         lead={
           <p>
-            Voiture ou taxi en panne, accidenté ou très kilométré : envoyez ses caractéristiques et quelques
-            photos. L&apos;équipe étudie la demande et vous répond. Il ne s&apos;agit ni d&apos;une estimation
-            automatique ni d&apos;une offre garantie.
+            Voiture non roulante, moteur HS, accidentée ou très kilométrée, taxi compris : envoyez ses
+            caractéristiques et quelques photos. L&apos;équipe étudie la demande et vous répond. Il ne s&apos;agit
+            ni d&apos;une estimation automatique ni d&apos;une offre garantie.
           </p>
         }
         actions={<ButtonLink href="#demande">Demander une étude</ButtonLink>}
@@ -100,6 +113,45 @@ export default function RachatPage() {
         </div>
         <p className="mt-6 max-w-3xl text-ink-3">
           Vous hésitez entre vendre, réparer ou faire détruire ? Lisez notre guide{" "}
+          <Link href="/blog/vendre-voiture-en-panne" className="font-semibold text-brand underline">
+            vendre une voiture en panne ou non roulante
+          </Link>
+          .
+        </p>
+      </Section>
+
+      <Section labelledBy="qui-title">
+        <Eyebrow>Avant de vendre</Eyebrow>
+        <H2 id="qui-title">Voiture non roulante : à qui la vendre ?</H2>
+        <div className="mt-8 grid gap-5 md:grid-cols-3">
+          <div className="card p-7">
+            <h3 className="text-xl font-semibold tracking-tight">À un particulier</h3>
+            <p className="mt-3 text-ink-2">
+              Interdit si la voiture n&apos;est plus en état de rouler, même avec une annonce « pour pièces ». Une voiture qui
+              roule encore suit les règles d&apos;une vente ordinaire, contrôle technique compris.
+            </p>
+          </div>
+          <div className="card p-7">
+            <h3 className="text-xl font-semibold tracking-tight">À un professionnel</h3>
+            <p className="mt-3 text-ink-2">
+              La bonne voie si le véhicule garde une valeur : réparation possible, pièces réutilisables. L&apos;offre dépend de
+              l&apos;examen du dossier ; aucun montant n&apos;est garanti à l&apos;avance.
+            </p>
+          </div>
+          <div className="card p-7">
+            <h3 className="text-xl font-semibold tracking-tight">Pour destruction</h3>
+            <p className="mt-3 text-ink-2">
+              Si le véhicule est hors d&apos;usage, il doit être remis à un centre VHU agréé, qui délivre le certificat de
+              destruction.{" "}
+              <Link href={pages.enlevement.path} className="font-semibold text-brand underline">
+                Voir l&apos;enlèvement d&apos;épave
+              </Link>
+              .
+            </p>
+          </div>
+        </div>
+        <p className="mt-6 max-w-3xl text-sm text-ink-3">
+          Source : Service-Public, « Peut-on vendre ou acheter un véhicule non roulant ? ». Le détail est expliqué dans notre guide{" "}
           <Link href="/blog/vendre-voiture-en-panne" className="font-semibold text-brand underline">
             vendre une voiture en panne ou non roulante
           </Link>

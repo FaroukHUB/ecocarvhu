@@ -378,5 +378,126 @@ export const cityLocal: Record<string, CityLocal> = {
       ],
     },
     nearby: [],
+    // Audit Search Console du 03/12/2026 : forte demande « épaviste Nice / 06 »,
+    // « enlèvement VHU Nice », « destruction voiture Nice ». Formulaire en 2e position.
+    // Aucune condition commerciale non validée (délai, prix, jours d'intervention).
+    order: [
+      "extra:nice-gratuite",
+      "form",
+      "extra:nice-etat",
+      "access",
+      "situations",
+      "extra:nice-destruction",
+      "extra:nice-documents",
+      "guide",
+      "faq",
+    ],
+    hideFormAside: true,
+    extraSections: [
+      {
+        id: "nice-gratuite",
+        eyebrow: "Épaviste à Nice et dans le 06",
+        title: "Enlèvement d'épave à Nice : ce qui est gratuit, ce qui se confirme",
+        paragraphs: [
+          "**La remise au centre VHU** : un véhicule hors d'usage complet remis à un centre VHU agréé ne coûte rien à son détenteur. C'est la règle, à Nice comme ailleurs.",
+          "**L'enlèvement chez vous** : venir chercher le véhicule dans une rue, une résidence ou un parking des Alpes-Maritimes est une prestation à part. Elle est gratuite pour un véhicule complet et accessible dans des conditions normales ; pour le reste, les conditions vous sont confirmées avant tout déplacement.",
+        ],
+        links: [
+          {
+            label: "Pourquoi « enlèvement gratuit » mérite une explication",
+            guide: "enlevement-epave-gratuit-paca",
+            anchor: "pourquoi-enlevement-gratuit-merite-une-explication",
+          },
+        ],
+        formCta: "Faire ma demande",
+      },
+      {
+        id: "nice-etat",
+        eyebrow: "Votre véhicule",
+        title: "Véhicule accidenté, en panne ou hors d'usage à Nice",
+        blocks: [
+          {
+            title: "Après un accident",
+            paragraphs: [
+              "Envoyez des photos sous plusieurs angles, en montrant les parties endommagées, et dites si une expertise a eu lieu.",
+              "Si le véhicule fait l'objet d'un gage ou d'une opposition, consultez les [démarches officielles sur Service-Public](https://www.service-public.fr/particuliers/vosdroits/F34107) avant la remise.",
+            ],
+          },
+          {
+            title: "Moteur HS, batterie morte",
+            paragraphs: [
+              "Une panne ne retire aucune pièce : tant que le moteur, le pot catalytique et la batterie sont en place, le véhicule reste complet.",
+              "Précisez si les roues tournent et si la direction est bloquée.",
+            ],
+          },
+          {
+            title: "Plus utilisé depuis longtemps",
+            paragraphs: [
+              "Garage, parking de résidence ou rue : indiquez où il se trouve, s'il a les pneus à plat, et s'il a reçu un avis des autorités.",
+            ],
+          },
+        ],
+        links: [
+          {
+            label: "Véhicule complet : une panne n'est pas une pièce manquante",
+            guide: "enlevement-epave-gratuit-paca",
+            anchor: "vehicule-complet-une-panne-n-est-pas-une-piece-manquante",
+          },
+        ],
+      },
+      {
+        id: "nice-destruction",
+        eyebrow: "Destruction",
+        title: "Destruction de voiture à Nice : qui fait quoi",
+        paragraphs: [
+          "Un véhicule hors d'usage (VHU) doit finir dans un **centre VHU agréé**. C'est ce centre, et lui seul, qui dépollue le véhicule, le démonte et délivre le **certificat de destruction**.",
+          "EcocarVHU s'occupe de l'enlèvement et remet le véhicule à un centre VHU agréé. Gardez la déclaration de cession et le certificat de destruction : ce sont les justificatifs qui prouvent que le véhicule ne vous appartient plus.",
+        ],
+        links: [
+          {
+            label: "Après l'enlèvement : qui prend en charge la destruction ?",
+            guide: "enlevement-epave-gratuit-paca",
+            anchor: "apres-l-enlevement-qui-prend-en-charge-la-destruction",
+          },
+        ],
+        sources: "Sources officielles : [ministère de la Transition écologique, VHU](https://www.ecologie.gouv.fr/politiques-publiques/vehicules-hors-dusage-vhu) · [Service-Public (F1468)](https://www.service-public.fr/particuliers/vosdroits/F1468).",
+      },
+      {
+        id: "nice-documents",
+        eyebrow: "Documents",
+        title: "Les papiers à préparer avant le rendez-vous",
+        blocks: [
+          {
+            title: "Dans la plupart des cas",
+            list: [
+              "La **carte grise**, barrée avec la mention « Vendu le … pour destruction » (ou « Cédé le … »), datée et signée par chaque titulaire.",
+              "La **déclaration de cession (cerfa 15776)** : l'exemplaire n° 2 est remis au centre VHU.",
+              "Un **certificat de situation administrative** de moins de 15 jours, gratuit en ligne.",
+            ],
+          },
+          {
+            title: "Les cas à signaler dans la demande",
+            list: [
+              "**Carte grise perdue ou volée** : déclaration de perte, ou récépissé de déclaration de vol.",
+              "**Immatriculation étrangère** : précisez le pays, les formalités sont différentes.",
+              "**Véhicule d'un proche** (succession, personne âgée) : dites qui détient les papiers et qui peut signer.",
+            ],
+          },
+        ],
+        links: [
+          {
+            label: "Les trois documents à préparer",
+            guide: "documents-enlevement-epave-paca",
+            anchor: "les-trois-documents-a-preparer-pour-la-remise",
+          },
+          {
+            label: "Sans carte grise",
+            guide: "documents-enlevement-epave-paca",
+            anchor: "sans-carte-grise-preciser-pourquoi-elle-manque",
+          },
+        ],
+        sources: "Source officielle : [Service-Public, véhicule à détruire (F1468)](https://www.service-public.fr/particuliers/vosdroits/F1468).",
+      },
+    ],
   },
 };
