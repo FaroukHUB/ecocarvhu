@@ -40,6 +40,7 @@ export const cityLocal: Record<string, CityLocal> = {
       "extra:gratuite",
       "form",
       "extra:etat",
+      "extra:casse",
       "access",
       "situations",
       "extra:documents",
@@ -100,6 +101,20 @@ export const cityLocal: Record<string, CityLocal> = {
             anchor: "vehicule-complet-une-panne-n-est-pas-une-piece-manquante",
           },
         ],
+      },
+      {
+        // Audit Search Console du 03/12/2026 : « casse auto Marseille » et « casse
+        // Marseille » sont les recherches marseillaises les plus proches de la 1re page.
+        id: "casse",
+        eyebrow: "Casse auto à Marseille",
+        title: "Vous cherchez une casse auto à Marseille ?",
+        paragraphs: [
+          "Pour se débarrasser d'une voiture hors d'usage, on cherche souvent « une casse ». Le bon interlocuteur est un **centre VHU agréé** : c'est la casse habilitée à dépolluer et détruire le véhicule, et à délivrer le **certificat de destruction**.",
+          "EcocarVHU ne tient pas de casse : le véhicule est enlevé là où il se trouve à Marseille, puis remis à un centre VHU agréé. Vous n'avez pas à l'y conduire ni à organiser son remorquage.",
+          "L'enlèvement est gratuit pour un véhicule complet et accessible dans des conditions normales ; dans les autres cas, les conditions vous sont confirmées avant tout déplacement.",
+          "Votre voiture garde de la valeur (réparable, peu kilométrée) ? Une [étude de rachat](/rachat-vehicule) peut être plus adaptée qu'une destruction.",
+        ],
+        formCta: "Faire enlever mon véhicule",
       },
       {
         id: "documents",

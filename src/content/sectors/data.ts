@@ -96,6 +96,7 @@ const baseSectors: Sector[] = [
         "épaviste Marseille",
         "enlèvement voiture Marseille",
         "enlèvement épave gratuit Marseille",
+        "casse auto Marseille",
       ],
     },
     lead:
